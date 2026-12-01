@@ -488,7 +488,11 @@ if (S.skak > 0) S.skak = 0;
 
   /* ── start ────────────────────────────────────────────── */
   document.addEventListener('startskarm:spela', () => { if (!S.kör) starta(); });
-  if (!document.getElementById('startskarm')) setTimeout(() => { if (!S.kör) starta(); }, 60);
+  // startskärmen står efter app.js i index.html – fråga först när sidan är läst,
+  // annars startar omgången (och round_start) bakom startskärmen
+  const startaUtanSkärm = () => { if (!document.getElementById('startskarm')) setTimeout(() => { if (!S.kör) starta(); }, 60); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startaUtanSkärm);
+  else startaUtanSkärm();
 
   // testkrok: gör mekaniken mätbar utan att spela
   window.__snake = {
