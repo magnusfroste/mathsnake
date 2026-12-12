@@ -1,10 +1,20 @@
 # Mathsnake
 
-Klassiska ormen med matte. En fråga i taget, tre äpplen med svar i spelplanen:
-ätt rätt svar så blir ormen längre, fel svar krymper den. En minut per omgång.
+Ormen som matte: ät äpplet med rätt svar och ormen blir längre, fel svar krymper den. En minut per omgång – inga texter att läsa, bara siffror, äpplen och en orm.
 
-Byggd för iPad (landskap) och telefon, utan inloggning, cookies eller
-tredjepartsanrop. Allt körs i webbläsaren.
+![Mathsnake](public/kort.png)
+
+**Spela:** https://mathsnake.skolappar.org · **På Skolappar:** [skolappar.org/app/mathsnake](https://www.skolappar.org/app/mathsnake) · öppen källkod (MIT)
+
+## Läroplanen
+
+Mathsnake följer Lgr22 och tränar det här centrala innehållet:
+
+- **Matematik, åk 1–3 – Taluppfattning och tals användning:** Metoder för beräkningar med naturliga tal, vid huvudräkning, överslagsräkning och skriftlig beräkning. Användning av digitala verktyg vid beräkningar. (MA.1-3.1.7)
+
+## Om Skolappar
+
+Mathsnake är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Mathsnake körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Form och bildspråk
 
@@ -56,31 +66,12 @@ mekaniken går att verifiera headless utan att spela.
 `Dockerfile` serverar `public/` med nginx. Appen körs på shipholm:
 <https://mathsnake.shipholm.dev/>. Katalogpost på skolappar.org.
 
-## Play it
+## Bygg en egen app
 
-**https://mathsnake.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/9f21a474-ab66-42ad-bc0d-f1028d889cb4
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
 
-> Ormen som matte: ät äpplet med rätt svar och ormen blir längre, fel svar krymper den. En minut per omgång – inga texter att läsa, bara siffror, äpplen och en orm.
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
 
-## About Skolappar
+## Licens
 
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
